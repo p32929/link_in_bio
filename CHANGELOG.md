@@ -11,6 +11,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - The `cacheline.html` page is now `unhelpfuldesktv.html`, with the new name of the channel, Unhelpful Desk, and its new picture and links. A small `cacheline.html` stays and sends visitors on, because old posts point to it.
 - Docs: OpenStore links in the README now use the new address, openstore.cc.cd.
 
+### Removed
+
+- The LinkedIn link on `unhelpfuldesktv.html`. The channel does not post there any more.
+
 ## 2026-11
 
 ### Changed
