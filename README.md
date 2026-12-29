@@ -18,7 +18,7 @@ A free, good-looking link-in-bio page that you own. Link-in-bio services want an
 2. **No build step** — Tailwind loads from a CDN, everything else is plain JS.
 3. **All content in one JSON object** — title, tagline, profile image, link categories, social icons.
 4. **Grouped links** — organise them under category headings instead of one long list.
-5. **Three ready-made examples** in the repo: `index.html`, `islamic.html` and `cacheline.html`.
+5. **Three ready-made examples** in the repo: `index.html`, `islamic.html` and `unhelpfuldesktv.html`.
 
 ## How to use it
 
