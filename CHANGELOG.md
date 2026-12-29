@@ -8,6 +8,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Changed
 
+- The `cacheline.html` page shows the channel's new name, Unhelpful Desk, with its new picture and links. The file keeps its name, because old posts point to it.
 - Docs: OpenStore links in the README now use the new address, openstore.cc.cd.
 
 ## 2026-11
